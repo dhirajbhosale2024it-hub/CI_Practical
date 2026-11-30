@@ -1,0 +1,10 @@
+
+{
+  "name": "ci-practical",
+  "version": "1.0.0",
+  "description": "Continuous Integration practical",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
