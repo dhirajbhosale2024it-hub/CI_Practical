@@ -8,4 +8,4 @@ let result = a + b;
 
 assert.strictEqual(result, 30);
 
-console.log("Test Passed Successfully!");
+console.log("CI Pipeline Executed Successfully!");
